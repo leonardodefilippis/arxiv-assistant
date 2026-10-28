@@ -1,0 +1,6 @@
+# Project-wide settings read by Python tools (pytest, ruff, ...).
+
+[tool.pytest.ini_options]
+# Let tests import arxiv_search.py from the project root.
+pythonpath = ["."]
+testpaths = ["tests"]
