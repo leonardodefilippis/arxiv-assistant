@@ -22,17 +22,17 @@ NAMESPACES = {
 def search_arxiv(query: str, max_results: int = 10) -> list[dict]:
     """Query the arXiv API and return a list of papers (see parse_feed)."""
     params = {
-                "search_query": query,
-                "max_results": max_results,
-                "start": 0,
-                "sortBy": "relevance",
-              }
+        "search_query": query,
+        "max_results": max_results,
+        "start": 0,
+        "sortBy": "relevance",
+    }
     response = requests.get(API_URL, params=params, timeout=30)
     response.raise_for_status()
     return parse_feed(response.text)
 
 
-def clean(text: str) -> str: 
+def clean(text: str) -> str:
     return " ".join(text.split())
 
 
@@ -47,25 +47,29 @@ def parse_feed(xml_text: str) -> list[dict]:
         abstract   str, on one line
         url        link to the abstract page
     """
-    
+
     root = ET.fromstring(xml_text)
     papers = []
     for entry in root.findall("atom:entry", NAMESPACES):
         title = clean(entry.find("atom:title", NAMESPACES).text)
-        authors = [name.text for name in entry.findall("atom:author/atom:name", NAMESPACES)]
+        authors = [
+            name.text for name in entry.findall("atom:author/atom:name", NAMESPACES)
+        ]
         published = entry.find("atom:published", NAMESPACES).text[:10]
         abstract = clean(entry.find("atom:summary", NAMESPACES).text)
         raw_id = entry.find("atom:id", NAMESPACES).text
         paper_id = raw_id.removeprefix("http://arxiv.org/abs/").rsplit("v", 1)[0]
         url = f"https://arxiv.org/abs/{paper_id}"
-        papers.append({
-            "id": paper_id,
-            "title": title,
-            "authors": authors,
-            "published": published,
-            "abstract": abstract,
-            "url": url,
-        })
+        papers.append(
+            {
+                "id": paper_id,
+                "title": title,
+                "authors": authors,
+                "published": published,
+                "abstract": abstract,
+                "url": url,
+            }
+        )
     return papers
 
 
