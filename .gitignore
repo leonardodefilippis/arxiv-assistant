@@ -1,0 +1,15 @@
+# Virtual environment (recreated from requirements.txt, never committed)
+.venv/
+
+# Secrets such as API keys (we will use this file in step 2)
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
