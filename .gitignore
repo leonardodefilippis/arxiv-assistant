@@ -1,7 +1,7 @@
-# Virtual environment (recreated from requirements.txt, never committed)
+# Virtual environment
 .venv/
 
-# Secrets such as API keys (we will use this file in step 2)
+# Secrets such as API keys
 .env
 
 # Python cache files
