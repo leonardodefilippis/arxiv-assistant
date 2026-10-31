@@ -11,6 +11,7 @@ from anthropic.types import Usage
 from dotenv import load_dotenv
 
 from arxiv_search import search_arxiv
+from citations import check_citations, extract_citations, format_references
 
 load_dotenv()  # puts ANTHROPIC_API_KEY from .env into the environment
 client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
@@ -97,7 +98,13 @@ def main() -> None:
     args = parser.parse_args()
 
     answer, papers, usage = answer_question(args.query, args.question, args.max_results)
+    valid_ids, invalid_ids = check_citations(extract_citations(answer), papers)
+
     print(answer)
+    print()
+    print(format_references(valid_ids, papers))
+    if invalid_ids:
+        print(f"WARNING: cited ids not in the given papers: {', '.join(invalid_ids)}")
     print()
     print(
         f"[{len(papers)} papers given to the model; "
