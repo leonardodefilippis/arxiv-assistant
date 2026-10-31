@@ -22,3 +22,35 @@ def extract_citations(answer: str) -> list[str]:
             if ARXIV_ID.fullmatch(piece) is not None and piece not in ids:
                 ids.append(piece)
     return ids
+
+
+def check_citations(
+    cited: list[str], papers: list[dict]
+) -> tuple[list[str], list[str]]:
+    """Split the cited ids into (valid, invalid), keeping their order.
+
+    An id is valid if it is the id of one of the papers given to the model.
+    """
+
+    id_set = {paper["id"] for paper in papers}
+    valid_ids = [paper_id for paper_id in cited if paper_id in id_set]
+    invalid_ids = [paper_id for paper_id in cited if paper_id not in id_set]
+
+    return valid_ids, invalid_ids
+
+
+def format_references(valid_ids: list[str], papers: list[dict]) -> str:
+    """Return one reference line per id, in the order of `valid_ids`."""
+
+    id_to_paper = {paper["id"]: paper for paper in papers}
+    references = []
+    for paper_id in valid_ids:
+        paper = id_to_paper[paper_id]
+        if len(paper["authors"]) <= 3:
+            authors = ", ".join(paper["authors"])
+        else:
+            authors = ", ".join(paper["authors"][:3]) + " et al."
+        references.append(
+            f'[{paper_id}] {authors}, "{paper["title"]}", {paper["published"][:4]}, {paper["url"]}'
+        )
+    return "\n".join(references)
