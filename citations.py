@@ -54,3 +54,18 @@ def format_references(valid_ids: list[str], papers: list[dict]) -> str:
             f'[{paper_id}] {authors}, "{paper["title"]}", {paper["published"][:4]}, {paper["url"]}'
         )
     return "\n".join(references)
+
+
+def citation_report(reply: str, papers: list[dict]) -> str:
+    """Return the reference list for the ids cited in `reply`, built from `papers`,
+    followed by a warning line if some cited ids are not in `papers`."""
+
+    valid_ids, invalid_ids = check_citations(extract_citations(reply), papers)
+    lines = []
+    if valid_ids:
+        lines.append(format_references(valid_ids, papers))
+    if invalid_ids:
+        lines.append(
+            f"WARNING: cited ids not in the given papers: {', '.join(invalid_ids)}"
+        )
+    return "\n".join(lines)

@@ -13,3 +13,6 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# Run traces (examples will be added by hand later)
+runs/

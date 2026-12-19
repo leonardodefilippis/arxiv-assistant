@@ -1,6 +1,11 @@
 """Tests for citations.py. No network and no API key needed."""
 
-from citations import check_citations, extract_citations, format_references
+from citations import (
+    check_citations,
+    citation_report,
+    extract_citations,
+    format_references,
+)
 
 # Hand-written papers with the same keys as parse_feed returns.
 PAPERS = [
@@ -66,3 +71,16 @@ def test_references_order_and_content():
     valid_ids = ["hep-th/9711200", "2502.02545"]
     text = '[hep-th/9711200] Juan Maldacena, "The Large N Limit", 1997, https://arxiv.org/abs/hep-th/9711200\n[2502.02545] Ann Lee, Bo Chen, Cy Roy et al., "Optimal Spectral Transitions", 2025, https://arxiv.org/abs/2502.02545'
     assert format_references(valid_ids, PAPERS) == text
+
+
+def test_citation_report_flags_invented_id():
+    reply = "A holds [2502.02545]. B holds [2502.02545, 9999.99999]."
+    report = citation_report(reply, PAPERS)
+    lines = report.split("\n")
+    assert len(lines) == 2
+    assert lines[0].startswith("[2502.02545] Ann Lee, Bo Chen, Cy Roy et al.")
+    assert lines[1] == "WARNING: cited ids not in the given papers: 9999.99999"
+
+
+def test_citation_report_without_citations():
+    assert citation_report("No relevant paper was found.", PAPERS) == ""
