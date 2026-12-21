@@ -16,3 +16,6 @@ __pycache__/
 
 # Run traces (examples will be added by hand later)
 runs/
+
+# Inspect eval logs
+logs/

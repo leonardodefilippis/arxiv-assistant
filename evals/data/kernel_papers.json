@@ -1,0 +1,127 @@
+{
+  "source": "arXiv API, query below, retrieved 2026-12-19 (one-shot trace)",
+  "query": "(abs:\"inner-product kernel\" OR abs:\"dot-product kernel\") AND (cat:stat.ML OR cat:cs.LG OR cat:math.ST)",
+  "question": "In rotationally invariant kernels, how does the spectrum depend on input dimension?",
+  "papers": [
+    {
+      "id": "1201.6530",
+      "title": "Random Feature Maps for Dot Product Kernels",
+      "authors": [
+        "Purushottam Kar",
+        "Harish Karnick"
+      ],
+      "published": "2012-01-31",
+      "abstract": "Approximating non-linear kernels using feature maps has gained a lot of interest in recent years due to applications in reducing training and testing times of SVM classifiers and other kernel based learning algorithms. We extend this line of work and present low distortion embeddings for dot product kernels into linear Euclidean spaces. We base our results on a classical result in harmonic analysis characterizing all dot product kernels and use it to define randomized feature maps into explicit low dimensional Euclidean spaces in which the native dot product provides an approximation to the dot product kernel with high confidence.",
+      "url": "https://arxiv.org/abs/1201.6530"
+    },
+    {
+      "id": "2002.12640",
+      "title": "A Spectral Analysis of Dot-product Kernels",
+      "authors": [
+        "Meyer Scetbon",
+        "Zaid Harchaoui"
+      ],
+      "published": "2020-02-28",
+      "abstract": "We present eigenvalue decay estimates of integral operators associated with compositional dot-product kernels. The estimates improve on previous ones established for power series kernels on spheres. This allows us to obtain the volumes of balls in the corresponding reproducing kernel Hilbert spaces. We discuss the consequences on statistical estimation with compositional dot product kernels and highlight interesting trade-offs between the approximation error and the statistical error depending on the number of compositions and the smoothness of the kernels.",
+      "url": "https://arxiv.org/abs/2002.12640"
+    },
+    {
+      "id": "2408.11656",
+      "title": "Macformer: Transformer with Random Maclaurin Feature Attention",
+      "authors": [
+        "Yuhan Guo",
+        "Lizhong Ding",
+        "Ye Yuan",
+        "Guoren Wang"
+      ],
+      "published": "2024-08-21",
+      "abstract": "Random feature attention (RFA) adopts random fourier feature (RFF) methods to approximate the softmax function, resulting in a linear time and space attention mechanism that enables the construction of an efficient Transformer. Inspired by RFA, we propose Macformer, a Transformer architecture that employs random Maclaurin features (RMF) to approximate various dot-product kernels, thereby accelerating attention computations for long sequence. Macformer consists of Random Maclaurin Feature Attention (RMFA) and pre-post Scaling Batch Normalization (ppSBN), the former is an unbiased approximation for dot-product kernelized attention and the later is a two-stage regularization mechanism guaranteeing the error of RMFA. We conducted toy experiments to demonstrate the efficiency of RMFA and ppSBN, and experiments on long range arena (LRA) benchmark to validate the acceleration and accuracy of Macformer with different dot-product kernels. Experiment results of Macformer are consistent with our theoretical analysis.",
+      "url": "https://arxiv.org/abs/2408.11656"
+    },
+    {
+      "id": "2409.00915",
+      "title": "On the Pinsker bound of inner product kernel regression in large dimensions",
+      "authors": [
+        "Weihao Lu",
+        "Jialin Ding",
+        "Haobo Zhang",
+        "Qian Lin"
+      ],
+      "published": "2024-09-02",
+      "abstract": "Building on recent studies of large-dimensional kernel regression, particularly those involving inner product kernels on the sphere $\\mathbb{S}^{d}$, we investigate the Pinsker bound for inner product kernel regression in such settings. Specifically, we address the scenario where the sample size $n$ is given by $αd^γ(1+o_{d}(1))$ for some $α, γ>0$. We have determined the exact minimax risk for kernel regression in this setting, not only identifying the minimax rate but also the exact constant, known as the Pinsker constant, associated with the excess risk.",
+      "url": "https://arxiv.org/abs/2409.00915"
+    },
+    {
+      "id": "2201.08712",
+      "title": "Improved Random Features for Dot Product Kernels",
+      "authors": [
+        "Jonas Wacker",
+        "Motonobu Kanagawa",
+        "Maurizio Filippone"
+      ],
+      "published": "2022-01-21",
+      "abstract": "Dot product kernels, such as polynomial and exponential (softmax) kernels, are among the most widely used kernels in machine learning, as they enable modeling the interactions between input features, which is crucial in applications like computer vision, natural language processing, and recommender systems. We make several novel contributions for improving the efficiency of random feature approximations for dot product kernels, to make these kernels more useful in large scale learning. First, we present a generalization of existing random feature approximations for polynomial kernels, such as Rademacher and Gaussian sketches and TensorSRHT, using complex-valued random features. We show empirically that the use of complex features can significantly reduce the variances of these approximations. Second, we provide a theoretical analysis for understanding the factors affecting the efficiency of various random feature approximations, by deriving closed-form expressions for their variances. These variance formulas elucidate conditions under which certain approximations (e.g., TensorSRHT) achieve lower variances than others (e.g., Rademacher sketches), and conditions under which the use of complex features leads to lower variances than real features. Third, by using these variance formulas, which can be evaluated in practice, we develop a data-driven optimization approach to improve random feature approximations for general dot product kernels, which is also applicable to the Gaussian kernel. We describe the improvements brought by these contributions with extensive experiments on a variety of tasks and datasets.",
+      "url": "https://arxiv.org/abs/2201.08712"
+    },
+    {
+      "id": "2605.14524",
+      "title": "Large Dimensional Kernel Ridge Regression: Extending to Product Kernels",
+      "authors": [
+        "Yang Zhou",
+        "Yicheng Li",
+        "Yuqian Cheng",
+        "Qian Lin"
+      ],
+      "published": "2026-05-14",
+      "abstract": "Recent studies have reported $\\textit{saturation effects}$ and $\\textit{multiple descent behavior}$ in large dimensional kernel ridge regression (KRR). However, these findings are predominantly derived under restrictive settings, such as inner product kernels on sphere or strong eigenfunction assumptions like hypercontractivity. Whether such behaviors hold for other kernels remains an open question. In this paper, we establish a broad, new family of large dimensional kernels and derive the corresponding convergence rates of the generalization error. As a result, we recover key phenomena previously associated with inner product kernels on sphere, including: $i)$ the $\\textit{minimax optimality}$ when the source condition $s\\le 1$; $ii)$ the $\\textit{saturation effect}$ when $s>1$; $iii)$ a $\\textit{periodic plateau phenomenon}$ in the convergence rate and a $\\textit {multiple-descent behavior}$ with respect to the sample size $n$.",
+      "url": "https://arxiv.org/abs/2605.14524"
+    },
+    {
+      "id": "1812.02108",
+      "title": "Relative concentration bounds for the spectrum of kernel matrices",
+      "authors": [
+        "Ernesto Araya Valdivia"
+      ],
+      "published": "2018-12-05",
+      "abstract": "In this paper we study the concentration properties for the eigenvalues of kernel matrices, which are central objects in a wide range of kernel methods and, more recently, in network analysis. We present a set of concentration inequalities tailored for each individual eigenvalue of the kernel matrix with respect to its known asymptotic limit. The inequalities presented here are of relative type, meaning that they scale with the eigenvalue in consideration, which results in convergence rates that vary across the spectrum. The rates we obtain here are faster than the typical $Ø(\\frac{1}{\\sqrt n})$ and are often exponential, depending on regularity assumptions of Sobolev type. One key feature of our results is that they apply to non positive kernels, which is fundamental in the context of network analysis. We show how our results are well suited for the study of dot product kernels, which are related to random geometric graphs on the sphere, via the graphon formalism. We illustrate our results by applying them to a variety of dot product kernels on the sphere and to the one dimensional Gaussian kernel.",
+      "url": "https://arxiv.org/abs/1812.02108"
+    },
+    {
+      "id": "2002.07281",
+      "title": "Deep Fourier Kernel for Self-Attentive Point Processes",
+      "authors": [
+        "Shixiang Zhu",
+        "Minghe Zhang",
+        "Ruyi Ding",
+        "Yao Xie"
+      ],
+      "published": "2020-02-17",
+      "abstract": "We present a novel attention-based model for discrete event data to capture complex non-linear temporal dependence structures. We borrow the idea from the attention mechanism and incorporate it into the point processes' conditional intensity function. We further introduce a novel score function using Fourier kernel embedding, whose spectrum is represented using neural networks, which drastically differs from the traditional dot-product kernel and can capture a more complex similarity structure. We establish our approach's theoretical properties and demonstrate our approach's competitive performance compared to the state-of-the-art for synthetic and real data.",
+      "url": "https://arxiv.org/abs/2002.07281"
+    },
+    {
+      "id": "2202.03474",
+      "title": "Random Gegenbauer Features for Scalable Kernel Methods",
+      "authors": [
+        "Insu Han",
+        "Amir Zandieh",
+        "Haim Avron"
+      ],
+      "published": "2022-02-07",
+      "abstract": "We propose efficient random features for approximating a new and rich class of kernel functions that we refer to as Generalized Zonal Kernels (GZK). Our proposed GZK family, generalizes the zonal kernels (i.e., dot-product kernels on the unit sphere) by introducing radial factors in their Gegenbauer series expansion, and includes a wide range of ubiquitous kernel functions such as the entirety of dot-product kernels as well as the Gaussian and the recently introduced Neural Tangent kernels. Interestingly, by exploiting the reproducing property of the Gegenbauer polynomials, we can construct efficient random features for the GZK family based on randomly oriented Gegenbauer kernels. We prove subspace embedding guarantees for our Gegenbauer features which ensures that our features can be used for approximately solving learning problems such as kernel k-means clustering, kernel ridge regression, etc. Empirical results show that our proposed features outperform recent kernel approximation methods.",
+      "url": "https://arxiv.org/abs/2202.03474"
+    },
+    {
+      "id": "2404.12597",
+      "title": "The phase diagram of kernel interpolation in large dimensions",
+      "authors": [
+        "Haobo Zhang",
+        "Weihao Lu",
+        "Qian Lin"
+      ],
+      "published": "2024-04-19",
+      "abstract": "The generalization ability of kernel interpolation in large dimensions (i.e., $n \\asymp d^γ$ for some $γ>0$) might be one of the most interesting problems in the recent renaissance of kernel regression, since it may help us understand the 'benign overfitting phenomenon' reported in the neural networks literature. Focusing on the inner product kernel on the sphere, we fully characterized the exact order of both the variance and bias of large-dimensional kernel interpolation under various source conditions $s\\geq 0$. Consequently, we obtained the $(s,γ)$-phase diagram of large-dimensional kernel interpolation, i.e., we determined the regions in $(s,γ)$-plane where the kernel interpolation is minimax optimal, sub-optimal and inconsistent.",
+      "url": "https://arxiv.org/abs/2404.12597"
+    }
+  ]
+}
