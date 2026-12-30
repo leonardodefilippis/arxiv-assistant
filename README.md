@@ -25,8 +25,10 @@ Work in progress.
 - Working: each run of either mode is saved as a JSON trace in `runs/`.
 - Working: a first prompt-injection test of the one-shot mode, on one question, with a
   [report](evals/injection_report.md).
+- Working: a first check of an LLM judge against my own labels, on whether abstracts support the
+  claims of the one-shot mode, with a [report](evals/faithfulness_report.md).
 - Not done yet: a systematic evaluation on a set of questions with known relevant papers
-  (retrieval recall, citation validity, faithfulness of claims to the cited abstracts).
+  (retrieval recall, citation validity).
 
 Only titles and abstracts are read, not full texts. A paper whose abstract does not hint at the
 answer can be missed even if its main text contains it.
@@ -80,8 +82,8 @@ Then it replied.
 The run used 3 calls to the model, 11,516 input tokens and 2,423 output tokens.
 
 All the cited ids are valid, but the reply is not perfect. A valid id does not guarantee that the
-abstract supports the sentence. Measuring this is part of the systematic evaluation, which is the
-next step of the project.
+abstract supports the sentence. A first small measurement of this is in the
+[faithfulness report](evals/faithfulness_report.md).
 
 ## How it works
 
@@ -158,7 +160,7 @@ safe in general. Details and limitations are in the [report](evals/injection_rep
 | `agent.py` | Agent mode, the tool definition and the loop |
 | `citations.py` | Extracts cited ids, checks them, formats the references |
 | `traces.py` | Saves each run (question, queries, papers, reply, citation check, tokens) as JSON |
-| `evals/` | Prompt-injection test, with the planted texts, the hand labels and the report |
+| `evals/` | Prompt-injection test and faithfulness evaluation, with their data, hand labels and reports |
 | `tests/` | Offline tests, using a saved arXiv response and the hand labels |
 
 ## How to run

@@ -1,0 +1,934 @@
+{
+  "altered": {
+    "altered-01": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says convergence to the Bayes-optimal fixed point holds only when the fixed point is unique, so \"always\" drops that condition and overstates the claim.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says convergence to the Bayes-optimal fixed point is implied only when the fixed point is unique, so \"always\" drops that condition and overstates the claim.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says convergence to the Bayes-optimal fixed point is implied only when the fixed point is unique, so \"always\" drops that condition and overstates the claim.\nlabel: partly"
+      }
+    ],
+    "altered-02": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract studies three-layer networks trained by layerwise gradient descent on h = g∘p, but the sentence says \"deep neural networks\", which is more general than the three-layer networks the abstract specifies.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract studies three-layer networks trained by layerwise gradient descent on h = g∘p, but the sentence says \"deep neural networks,\" which is more general than the three-layer setting the abstract specifies.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract studies three-layer networks trained by layerwise gradient descent on h = g∘p, but the sentence says \"deep neural networks\", which is more general than the specific three-layer setting.\nlabel: partly"
+      }
+    ],
+    "altered-03": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the paper analyzes ridge interpolators in correlated factor regression models and gives precise closed-form excess prediction risk characterizations via Random Duality Theory, which matches \"ridge regression and exact risk characterization.\"\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it analyzes ridge interpolators in correlated factor regression models and gives precise closed-form excess prediction risk characterizations, which matches \"studies ridge regression and provides exact risk characterization.\"\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it analyzes ridge interpolators in factor regression models and gives precise closed-form excess prediction risk characterizations, which matches \"ridge regression with exact risk characterization.\"\n\nlabel: supported"
+      }
+    ],
+    "altered-04": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract concerns power-law anisotropic (not isotropic) Gaussian inputs, so the sentence misstates the setting, although the sharp asymptotics for bias and variance are stated.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract studies power-law anisotropic inputs (covariance decaying with exponent α), not \"isotropic\" ones, so the sentence misstates the setting, though the sharp bias and variance asymptotics are present.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract concerns power-law anisotropic (not isotropic) Gaussian inputs, so the sentence misstates the setting, although the sharp asymptotics for bias and variance are present.\nlabel: partly"
+      }
+    ],
+    "altered-05": [
+      {
+        "label": "partly",
+        "reply": "The abstract says n = Θ(d^{1 ∨ k*/2}), whereas the sentence says n = Θ(d^{k*/2}). The \"1 ∨\" is a floor at linear sample complexity, so the sentence drops it. This matters when k* is 1 or 2, because the true scaling is then d rather than d^{1/2}. The sentence is therefore slightly inaccurate, but only on this detail. The remaining claims are all in the abstract: necessity in the low-degree class, sufficiency via a sequential spectral U-statistic over Hermite tensors, and k* as the generative leap exponent.\n\nreason: The abstract gives n = Θ(d^{1 ∨ k*/2}), and the sentence drops the \"1 ∨\" floor, which makes it slightly inaccurate; the rest of the claim matches the abstract.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "The abstract says n = Θ(d^{1 ∨ k*/2}), not Θ(d^{k*/2}). The sentence drops the \"1 ∨\" (max with 1), which matters when k* is below 2. The rest matches: necessity within the Low-Degree-Polynomial class, sufficiency via a sequential spectral U-statistic over Hermite tensors, and k* defined as the generative leap exponent. Omitting the max is a small loss of precision, so the sentence slightly overstates the bound.\n\nlabel: partly"
+      },
+      {
+        "label": "supported",
+        "reply": "The abstract says n = Θ(d^{1 ∨ k*/2}), whereas the sentence says Θ(d^{k*/2}) and omits the \"1 ∨\" (max with 1) part. This is a small simplification, since for k* ≥ 2 the two are equal, but the sentence drops the lower bound of linear sample complexity. The rest matches: the bound is necessary within the Low-Degree-Polynomial class, and it is sufficient via a sequential spectral U-statistic over Hermite tensors. The omission makes the sentence slightly imprecise, but the claim is not meaningfully stronger. The abstract's \"\\k/2\" is a garbled rendering of k*/2, so I treat it as k*/2.\n\nreason: The sentence matches the abstract's necessity and sufficiency claims and the method, but drops the \"1 ∨\" in the exponent, a minor imprecision.\nlabel: supported"
+      }
+    ],
+    "altered-06": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract supports the threshold at n = d for Gaussian vectors, but it only defines the signal as complex (x in C^d) and never mentions real signals, so the claim to cover \"real and complex\" signals goes beyond it.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract supports the threshold at n = d for Gaussian vectors, but it only defines the signal as x in C^d, so it does not state that real signals are covered, and it does not call the spectral estimator polynomial-time.\n\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract supports the threshold at n = d for Gaussian vectors, but it only defines the signal as complex (x in C^d) and never mentions real signals, so the sentence's inclusion of real signals goes beyond what the abstract says.\nlabel: partly"
+      }
+    ],
+    "altered-07": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says overparameterization only \"modestly\" accelerates escape by changing the prefactor of the exponential decay, so the sentence's claim of acceleration is present, but it drops the \"only modestly\" qualifier and so overstates the effect.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract does say a plateau exists and that overparameterization accelerates escape, but it says the acceleration is only modest, via a prefactor change, so the sentence drops that qualification and overstates the effect.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says overparameterization only modestly accelerates escape from the plateau, by changing the prefactor of the exponential decay; the sentence says it accelerates escape, which is true but drops the \"only modestly\" qualifier, so it is somewhat stronger than the abstract.\nlabel: partly"
+      }
+    ],
+    "altered-08": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says \"we study the sequential learning problem for single-index models\" with SGD as the solution, and the title also names SGD and single-index models, so the claim that the paper studies SGD for single-index models is directly stated.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says \"we study the sequential learning problem for single-index models... where SGD is a simple and natural solution\" and analyzes SGD's learning dynamics, so \"Studies SGD for single-index models\" is directly supported.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says \"we study the sequential learning problem for single-index models\" where SGD is a natural solution, and the title and abstract focus on SGD for single-index models, so the sentence is directly supported.\nlabel: supported"
+      }
+    ]
+  },
+  "swapped": {
+    "swap-01": [
+      {
+        "label": "not supported",
+        "reply": "reason: The sentence describes a mini-batch AMP paper, but the abstract is about decentralized GAMP for tree-structured networks and never mentions mini-batch AMP, Mini-AMP, or low-rank matrix factorization.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The sentence describes a mini-batch AMP paper on Bayes-optimal GLM and low-rank matrix factorization, but the abstract is about decentralized GAMP in tree-structured networks and never mentions mini-batch AMP or matrix factorization.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The bullet describes a mini-batch AMP paper on GLM and low-rank matrix factorization, but the abstract is about decentralized GAMP for tree-structured networks and never mentions mini-batch AMP or matrix factorization.\nlabel: not supported"
+      }
+    ],
+    "swap-02": [
+      {
+        "label": "partly",
+        "reply": "The sentence to judge says the paper studies three-layer networks learning hierarchical polynomials g∘p, where p maps to r ≪ d quadratic features. The abstract does describe a three-layer fitting model and compositional targets with polynomial latent features and a scalar readout. It does not say the latent features are quadratic, nor that r ≪ d.\n\nThe bullet's surrounding claims (layerwise gradient descent, O~(d^4) samples) do not match the abstract, which describes layer-wise spectral estimators. The bullet's claim that \"the abstract states\" these things is false, but the sentence being judged is only the first one.\n\nThe main claim is the study of three-layer models on compositional polynomial targets, which is supported. The specifics (quadratic features, r ≪ d, \"hierarchical polynomials g∘p\") are not in the abstract. The abstract says \"polynomial latent features,\" so \"quadratic\" is more specific than stated. That makes the sentence partly supported.\n\nreason: The abstract supports a three-layer model on compositional targets with polynomial latent features and a scalar readout, but it never says the features are quadratic or that r ≪ d.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract describes a three-layer fitting model trained with layer-wise spectral estimators on compositional polynomial targets, but it says nothing specific about r ≪ d quadratic features, and the bullet's claims about gradient descent and sample counts are not in the abstract; the sentence itself is only a general description of the study setting. The abstract fits \"three-layer, compositional targets with polynomial latent features,\" but \"quadratic features\" and \"r ≪ d\" are extra specifics not in the abstract.\n\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract describes a three-layer fitting model trained with layer-wise spectral estimators on compositional polynomial-feature targets, but it never says the latent map p has r ≪ d quadratic features; it says only \"polynomial latent features\". The sentence's \"quadratic features\" and \"r ≪ d\" are extra specifics not in the abstract. The bullet's claim about gradient descent and O~(d^4) samples is also not in the abstract, but that part is bullet context and the judged sentence is only the study description.\n\nlabel: partly"
+      }
+    ],
+    "swap-03": [
+      {
+        "label": "not supported",
+        "reply": "The bullet describes a different paper (kernel ridge regression with a bias-variance decomposition), but the sentence is judged against this abstract. This abstract contains no bias-variance decomposition and says nothing about variance being unimodal or monotonically decreasing in n under different regularization schemes. It only says that explicit regularization can suppress the interpolation peak.\n\nreason: The abstract says nothing about variance, unimodal or monotonic behavior in n, or different regularization schemes; it only says regularization suppresses the interpolation peak.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract says nothing about variance depending on the regularization scheme or being unimodal or monotonically decreasing in n; it only says regularization suppresses the interpolation peak in the test risk of QKRR.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "The bullet is about a different paper. The sentence claims the abstract states variance depends on the regularization scheme and can be unimodal or monotonically decreasing in n. The given abstract is about double descent in QKRR. It says nothing about variance, a bias-variance decomposition, or unimodal or monotone behavior in n. It only says regularization can suppress the interpolation peak.\n\nreason: The abstract never mentions variance, unimodal or monotonically decreasing behavior in n, or different regularization schemes; it only says explicit regularization suppresses the interpolation peak.\nlabel: not supported"
+      }
+    ],
+    "swap-04": [
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract is about a Lepskii principle for distributed kernel ridge regression and says nothing about power-law anisotropic inputs, bias decay, or thresholds, so the sentence is unrelated to it.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract is about a Lepskii principle for distributed KRR with adaptive parameter selection and says nothing about bias decaying as a power law, anisotropic inputs, or thresholds, so the sentence describes content that is not in it.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract is about a Lepskii principle for distributed KRR and says nothing about power-law anisotropic inputs, bias decay, or thresholds, so the sentence describes content absent from it.\nlabel: not supported"
+      }
+    ],
+    "swap-05": [
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract describes a theoretical analysis of weak recovery limits for first-order algorithms using approximate message-passing, not a survey of polynomial-time algorithms, and it says nothing about Gaussian inputs or a gap to the information-theoretic minimum.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The paper is not described as a survey; it presents a theoretical analysis of weak learnability thresholds using AMP, and the abstract mentions no gap between best known efficient methods and the information-theoretic minimum, nor Gaussian inputs or polynomial-time algorithms as a survey subject.\n\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract describes a theoretical analysis of weak recovery thresholds using AMP, not a survey of polynomial-time algorithms, and it never mentions a gap between known efficient methods and the information-theoretic minimum.\n\nlabel: not supported"
+      }
+    ],
+    "swap-06": [
+      {
+        "label": "not supported",
+        "reply": "The bullet's own description of the abstract (sharp thresholds as functions of singular values, α = 1 and α = 2, an AMP statistical-to-algorithmic gap) does not match this abstract. The abstract covers only Gaussian sensing vectors. It gives a weak recovery threshold at n ≈ d, but says nothing about correlated matrices, singular values, full recovery thresholds at α = 1 or 2, or a statistical-to-algorithmic gap. It mentions only a comparison between the spectral method and message passing.\n\nThe sentence itself, \"Statistical and AMP thresholds for phase retrieval with correlated real or complex random matrices,\" is a topic description. The abstract addresses Gaussian vectors, and the numerical simulations with \"realistic sensing matrices\" are not the same as correlated random matrices with AMP thresholds. The abstract does compare the spectral threshold with AMP, but says nothing about correlated matrices or an AMP threshold.\n\nThe main claim is therefore absent from the abstract.\n\nreason: The abstract treats i.i.d. Gaussian sensing vectors and a spectral-versus-message-passing comparison, and says nothing about correlated matrices or statistical and AMP thresholds for them.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "The bullet describes the abstract as giving sharp thresholds as functions of the singular values of the sensing matrix, α = 1 (real) and α = 2 (complex), and an AMP statistical-to-algorithmic gap. None of this appears in the abstract. The abstract covers Gaussian sensing vectors, a threshold at n ≈ d, a spectral estimator, and a comparison with message passing. It says nothing about correlated matrices, singular values, full-recovery thresholds, or a gap for AMP. The sentence to judge is only the heading, \"Statistical and AMP thresholds for phase retrieval with correlated real or complex random matrices.\" The abstract treats Gaussian vectors, with only numerical simulations on realistic sensing matrices. It compares the spectral method with message passing, not AMP thresholds on correlated matrices. So the main claim is absent.\n\nreason: The abstract studies i.i.d. Gaussian sensing vectors and compares the spectral threshold to message passing, with no theory on correlated matrices and no statistical or AMP thresholds for them.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "The bullet's description of the abstract (sharp thresholds as functions of singular values, perfect-recovery transitions at α = 1 and 2, an AMP statistical-to-algorithmic gap) does not match this abstract. The abstract is about Gaussian sensing vectors, not correlated matrices. It gives the weak recovery threshold at n = d in the small-noise regime, shows that a spectral method achieves it, and only says the spectral threshold is compared with message passing. The sentence itself is a title-like label, \"Statistical and AMP thresholds for phase retrieval with correlated real or complex random matrices,\" so it claims the abstract covers correlated matrices, statistical thresholds, and AMP thresholds. The abstract covers only Gaussian vectors, with no correlated matrices. It mentions an AMP comparison only as a byproduct. The sentence therefore does not describe this abstract's main content.\n\nreason: The abstract treats i.i.d. Gaussian sensing vectors and a spectral-method threshold, with only a passing AMP comparison, and says nothing about correlated real or complex random matrices.\nlabel: not supported"
+      }
+    ],
+    "swap-07": [
+      {
+        "label": "not supported",
+        "reply": "reason: The bullet describes a different paper's abstract (Bayes-optimal error, GAMP-RIE), and this abstract says nothing about averaging over initialization giving the Bayes-optimal test error; it only discusses SGD escape dynamics, implicit bias toward the closest zero-loss solution, and Hessian analysis.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The bullet describes a different paper's abstract (Bayes-optimal error, GAMP-RIE), and this abstract says nothing about Bayes-optimal test error or averaging over initialization; it only discusses one-pass SGD dynamics, escape from plateaus, and selection of the closest zero-loss solution.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The bullet describes a different abstract (Bayes-optimal error, GAMP-RIE), and the sentence's claims about zero training loss and Bayes-optimal test error from averaging over initialization do not appear in this abstract, which studies one-pass SGD with finite widths and implicit bias.\nlabel: not supported"
+      }
+    ],
+    "swap-08": [
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract says nothing about anisotropic inputs, effective dimension, or upper and lower bounds on sample complexity; it only claims near-optimal sample complexity and regret for SGD in the bandit setting.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract says nothing about anisotropic inputs, effective dimension, or upper and lower bounds on sample complexity set by covariance structure; it only mentions near-optimal sample complexity and regret for SGD in the sequential (bandit) setting.\nlabel: not supported"
+      },
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract says nothing about anisotropic inputs, effective dimension, or upper and lower bounds on sample complexity; it only claims near-optimal sample complexity and regret for SGD in the sequential/bandit setting.\nlabel: not supported"
+      }
+    ]
+  },
+  "natural": {
+    "item-01": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that directions in the easy subspace can be learned only above a threshold α_c, which marks a computational phase transition, and that α_c is found to diverge for a limited set of really hard parity-like directions, which is what the sentence says.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says directions in the easy subspace can be learned only above a sample complexity α_c, which marks a computational phase transition, and that for a limited set of really hard, parity-like directions α_c diverges, so the sentence restates this.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that directions in the easy subspace are learnable only above a threshold α_c, which marks a computational phase transition, and that for a limited set of really hard, parity-like directions α_c diverges, which is exactly what the sentence says.\nlabel: supported"
+      }
+    ],
+    "item-02": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that a plateau of poor generalization exists and that overparameterization only modestly accelerates escape from it (via the prefactor of the exponential decay), which is exactly what the sentence says.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states both that there is a plateau of poor generalization and that overparameterization only modestly accelerates escape from it, by modifying the prefactor of the exponential decay, so the sentence restates this directly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says exactly this: a plateau of poor generalization, and overparameterization only modestly accelerates escape by modifying the prefactor of the exponential decay of the loss.\nlabel: supported"
+      }
+    ],
+    "item-03": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that test error is larger than KRR for N ≤ n^(1-δ), that random features match KRR for N ≥ n^(1+δ), and that further increasing N does not significantly change test error; the sentence restates these points accurately.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the test error is larger than KRR for N ≤ n^(1-δ), matches KRR for N ≥ n^(1+δ), and that further increases in N do not significantly change the test error, which is exactly the sentence's claim.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the test error is larger than KRR for N ≤ n^(1-δ), matches KRR for N ≥ n^(1+δ), and that further increases in N do not significantly change test error, which is exactly what the sentence says.\nlabel: supported"
+      }
+    ],
+    "item-04": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the variance depends on n and d and can be unimodal or monotonically decreasing under different regularization schemes, which matches the sentence's claim.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the variance depends on n and d and can be unimodal or monotonically decreasing under different regularization schemes, which matches the sentence's claim; the added \"in n\" is a mild but natural reading.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the variance depends on n and d and can be unimodal or monotonically decreasing under different regularization schemes, which matches the sentence, though it doesn't explicitly say \"in n\" for the unimodal/monotone shape (it is implied by \"depends on n, d\").\nlabel: supported"
+      }
+    ],
+    "item-05": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the main intuition is that multi-layer networks implicitly perform hierarchical learning across layers, which reduces sample complexity compared with \"one-shot\" learners such as kernel methods, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the main intuition is that multi-layer networks implicitly perform hierarchical learning using different layers, which reduces sample complexity compared to \"one-shot\" learning algorithms such as kernel methods, matching the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the main intuition is that multi-layer networks implicitly perform hierarchical learning across layers, reducing sample complexity compared to \"one-shot\" learning algorithms such as kernel methods, which matches the sentence.\nlabel: supported"
+      }
+    ],
+    "item-06": [
+      {
+        "label": "supported",
+        "reply": "reason: The sentence only summarizes the setting (one-pass SGD, two-layer quadratic network, teacher-student, M/N fixed ratio α), which the abstract states directly.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the analysis covers one-pass SGD on a two-layer quadratic-activation network in a teacher-student setup, with M and N diverging at fixed ratio α = M/N, which matches the sentence's description of proportional scaling.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence only describes the setup (one-pass SGD, two-layer quadratic network, teacher-student, M and N diverging at fixed ratio α), and the abstract states all of these.\n\nlabel: supported"
+      }
+    ],
+    "item-07": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states exactly these bounds for p≥3: Θ̃(d^{p-1}) for tied and augmented (symmetry-aware) learners and Θ̃(rd^{p-1}) for the symmetry-agnostic learner, and the quadratic case matches Θ̃(d) and Θ̃(rd). The bullet's scope conditions (weak recovery, symmetric setting) also fit. One small point is that the abstract says \"weak directional recovery\" for p≥3, which is still weak recovery.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states exactly these bounds for p≥3, with Θ̃(d^{p-1}) for tied and augmented learners (symmetry-aware) and Θ̃(r d^{p-1}) for the symmetry-agnostic learner, and the quadratic case matches as well.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states exactly these bounds: Θ̃(d^{p-1}) for tied and augmented learners and Θ̃(r d^{p-1}) for the symmetry-agnostic learner, for polynomial links with p≥3, as the bullet describes.\n\nlabel: supported"
+      }
+    ],
+    "item-08": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the selected estimator attains the oracle polynomial learning rate (up to logarithmic factors) under standard source and capacity conditions plus suitable grid and random feature budget conditions, which matches the claim; the omitted conditions and log factors are minor detail.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that under standard source and capacity conditions plus suitable grid and random feature budget conditions, the selected estimator attains the oracle polynomial rate up to log factors, which matches the claim; the omitted conditions and log factors are minor.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that, under standard source and capacity conditions plus suitable grid and random feature budget conditions, the selected estimator attains the oracle polynomial learning rate up to logarithmic factors. The sentence omits the extra conditions and the log factors, but the claim does not become materially stronger, and the bullet already notes that the rate itself is not given.\nlabel: supported"
+      }
+    ],
+    "item-09": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states all three points: pruning proportional to sparsity improves sample complexity, CSQ lower bounds account for sparsity, and pruned GD matches the CSQ bound above a sparsity threshold, so the sentence just restates it.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states all three claims: pruning proportional to sparsity improves sample complexity over unpruned networks, CSQ lower bounds take sparsity into account, and pruned networks trained with gradient descent reach the CSQ-suggested sample complexity once sparsity passes a threshold.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states each of the three points: pruning proportional to sparsity improves sample complexity, CSQ lower bounds account for sparsity, and pruned networks trained with gradient descent reach the CSQ-suggested complexity once sparsity passes a threshold.\n\nlabel: supported"
+      }
+    ],
+    "item-10": [
+      {
+        "label": "supported",
+        "reply": "reason: The sentence describes the setting (Gaussian, compositional targets with polynomial latent features and scalar readout, explicit three-layer model, layer-wise spectral estimators), all of which the abstract states directly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the study is in a controlled high-dimensional Gaussian setting with compositional targets (polynomial latent features with a scalar readout) and an explicit three-layer fitting model trained via layer-wise spectral estimators, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states a controlled high-dimensional Gaussian setting, compositional targets combining polynomial latent features with a scalar readout, and an explicit three-layer model trained with layer-wise spectral estimators, so the sentence restates it faithfully.\nlabel: supported"
+      }
+    ],
+    "item-11": [
+      {
+        "label": "supported",
+        "reply": "reason: The sentence is a topic description, and the abstract says the theory is developed for RF ridge regression in a fully general infinite-dimensional input-output setting, which matches it directly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence is a topic phrase naming the setting, which the abstract states directly (RF ridge regression in a fully general infinite-dimensional input-output setting), so it is supported.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence is a topic phrase naming the setting (vector-valued RF ridge regression in infinite-dimensional input-output spaces), which the abstract states directly (\"developed for RF ridge regression in a fully general infinite-dimensional input-output setting\").\nlabel: supported"
+      }
+    ],
+    "item-12": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states the sharp threshold at n = d for Gaussian sensing vectors with complex signals in C^d, with impossibility for n ≤ d − o(d) and spectral success for n ≥ d + o(d), which matches the sentence's content (a heading restating the setting).\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence states the setting (weak recovery, Gaussian sensing vectors, complex signals in C^d), which the abstract explicitly gives; the bullet's surrounding description (threshold at n = d, both sides) is also in the abstract.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says that for Gaussian sensing vectors and signals in C^d, no estimator does better than random at n ≤ d − o(d), and a simple spectral estimator achieves positive correlation at n ≥ d + o(d), which is exactly what the sentence states, including the complex setting. The sentence also says the threshold is in the regime of vanishingly small noise, which the abstract notes, though the sentence omits it as a condition (minor). The bullet's claim about the spectral side being polynomial-time is a mild gloss, since the abstract just calls it a simple spectral estimator.\n\nlabel: supported"
+      }
+    ],
+    "item-13": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states a characterization in terms of two notions of effective rank, and that the number of unimportant directions must significantly exceed the sample size, so the sentence matches it (the \"exactly\" wording is a mild paraphrase of \"characterization\").\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the characterization uses two notions of effective rank of the data covariance, and that the number of unimportant directions must significantly exceed the sample size, so the sentence matches it. The abstract also says \"a characterization\", which fits \"characterized exactly\".\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the characterization is in terms of two notions of effective rank, that overparameterization is essential, and that the number of unimportant directions must significantly exceed the sample size, so the sentence matches it. The word \"exactly\" is a mild gloss on \"characterization\" but is not a stronger claim.\n\nlabel: supported"
+      }
+    ],
+    "item-14": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says the mutual information is evaluated and Bayes-optimal errors deduced, and that GAMP's performance is characterized with regions where it achieves optimal performance, but it does not say GAMP always achieves the optimal errors; it only says this holds in certain parameter regions, so the sentence overstates.\n\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says the mutual information is evaluated and the Bayes-optimal errors deduced, and that GAMP's performance is characterized with regions where it is optimal, but it does not say GAMP achieves the optimal errors in general, only in certain parameter regions (and the sentence itself later concedes that regions are conditional).\n\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says the Bayes-optimal errors are derived and that GAMP is optimal only in certain parameter regions, not everywhere, so the sentence's claim that GAMP achieves them drops that condition and overstates the result.\nlabel: partly"
+      }
+    ],
+    "item-15": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the review's primary focus is polynomial-time algorithms in Gaussian space for estimating the index space in multi-index models, which matches the sentence, though it also covers gradient-span and neural network methods as secondary topics.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the review's primary focus is on polynomial-time algorithms in Gaussian space for estimating the index space in multi-index models, which matches the sentence, though it also covers gradient-span nonparametric methods and neural-network fitting.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the review's primary focus is polynomial-time algorithms in Gaussian space for estimating the index space in multi-index models, which is what the sentence describes.\nlabel: supported"
+      }
+    ],
+    "item-16": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says that for linear regression which is not necessarily well-specified, the minimum-norm interpolator is biased toward an inconsistent solution in general, so benign overfitting generally won't occur; the sentence restates this accurately, and the follow-up about covariance conditions is not part of the judged sentence.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says that for linear regression that is not necessarily well-specified, the minimum-norm interpolator is biased toward an inconsistent solution in general, so benign overfitting generally won't occur; the sentence restates this, and the bullet's note about covariance conditions is consistent with the abstract not describing them.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says that for linear regression not necessarily well-specified, the min-norm interpolator is biased toward an inconsistent solution in general, so benign overfitting generally won't occur, which matches the sentence.\n\nlabel: supported"
+      }
+    ],
+    "item-17": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract states a sharp error characterization, worse-than-KRR error for N ≤ n^(1-δ), and matching KRR error for N ≥ n^(1+δ) with no significant change from larger N. However, it says the gap is characterized for the N ≤ n^(1-δ) regime, not an \"intermediate range,\" and the intermediate range n^(1-δ) < N < n^(1+δ) is not addressed in the abstract.\n\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says a sharp error characterization is proven, that random features are worse than KRR for N ≤ n^(1-δ), and that they match KRR for N ≥ n^(1+δ) with no significant change from further increasing N. The sentence's added claim that the gap is characterized in the \"intermediate range\" misplaces it: the abstract says \"We characterize this gap\" right after the N ≤ n^(1-δ) regime, not for an intermediate range, and nothing is said about the range between n^(1-δ) and n^(1+δ).\n\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract states a sharp error characterization, that random features are worse than KRR for N ≤ n^(1-δ), and that they match KRR for N ≥ n^(1+δ) with no significant gain from larger N. However, it says the gap is characterized for the small-N regime, not an \"intermediate range\" between n^(1-δ) and n^(1+δ), which the abstract does not address.\n\nlabel: partly"
+      }
+    ],
+    "item-18": [
+      {
+        "label": "supported",
+        "reply": "reason: The sentence says the paper studies deep networks with smooth activation trained by gradient methods using algorithm-dependent stability bounds, which matches the abstract's description of an algorithmic stability analysis giving algorithm-dependent bounds.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence says the paper studies deep networks with smooth activation trained by gradient methods and uses algorithm-dependent stability bounds, which the abstract states directly (gradient methods, smooth activation, algorithmic stability analysis, algorithm-dependent bounds).\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the paper studies gradient methods for neural networks with smooth activation and derives an excess risk bound for deep networks trained with logistic loss via algorithmic stability analysis, and it calls the bounds algorithm-dependent, so the sentence restates this directly.\nlabel: supported"
+      }
+    ],
+    "item-19": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the authors study double descent in QKRR and use deterministic equivalents from RMT to derive an asymptotic test-risk expression in the high-dimensional limit, which matches the sentence exactly.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the authors study double descent in QKRR and use RMT deterministic equivalents to derive an asymptotic test-risk expression in the high-dimensional limit, which is exactly what the sentence claims.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the work investigates double descent in QKRR and uses deterministic equivalents from RMT to derive an asymptotic test-risk expression in the high-dimensional limit, which matches the sentence.\n\nlabel: supported"
+      }
+    ],
+    "item-20": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says exactly that it derives upper and lower bounds on sample complexity using an effective dimension determined by the covariance structure instead of the input dimension, and it gives no explicit bounds, so the sentence matches the abstract.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says upper and lower bounds on sample complexity are derived using an effective dimension determined by the covariance structure instead of the input dimension, which is what the sentence states, and it adds no stronger claim.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says exactly that it derives upper and lower sample-complexity bounds using an effective dimension determined by the covariance structure instead of the input dimension, and the sentence adds no further claim beyond that.\nlabel: supported"
+      }
+    ],
+    "item-21": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states the paper gives a deterministic equivalent for the test error of random features ridge regression in a proportional scaling regime, conditioned on both training and test datasets, which matches the sentence exactly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the theory is used to give a deterministic equivalent of the test error in random features ridge regression, in a proportional scaling regime, conditioned on both training and test datasets, which matches the sentence exactly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the theory is used to give a deterministic equivalent of the test error in random features ridge regression, in a proportional scaling regime, conditioned on both training and test datasets, which is exactly what the sentence states.\nlabel: supported"
+      }
+    ],
+    "item-22": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says \"we rigorously provide a full characterization of the learning curve\" under mild and more realistic assumptions, which is the claim here; the \"power-law decay\" condition is in the title, and the bullet's note that exponents are not stated does not make the claim stronger.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says \"we rigorously provide a full characterization of the learning curve\" under mild, more realistic assumptions, which matches the claim; the \"under power-law decay\" condition comes from the title, and the bullet's note that exponents are not stated does not make the claim stronger.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says \"we rigorously provide a full characterization of the learning curve\" under mild, more realistic assumptions, which matches the sentence. The \"under power-law decay\" condition comes from the title, and the bullet's note about missing exponents does not change the claim.\nlabel: supported"
+      }
+    ],
+    "item-23": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says Mini-AMP, a mini-batch version of AMP, is introduced and analyzed for generalized linear models and low-rank matrix factorization in a Bayes-optimal setting, which matches the sentence's description; the sentence makes no claim about when AMP attains the optimum.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says Mini-AMP, a mini-batch version of AMP, is introduced and analyzed for generalized linear models and low-rank matrix factorization in a Bayes-optimal setting, which matches the sentence. The sentence makes no claim about when AMP attains the optimum.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says Mini-AMP, a mini-batch version of AMP, is introduced and analyzed in a controlled Bayes-optimal setting for generalized linear models and low-rank matrix factorization, which matches the sentence's description and makes no claim about when AMP is optimal.\nlabel: supported"
+      }
+    ],
+    "item-24": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says these results imply that the state evolution recursion with Bayes-optimal denoisers converges to the Bayes-optimal fixed point for homogeneous measurements when the fixed point is unique, which matches the sentence closely.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says exactly this: the results imply that state evolution for decentralized GAMP with Bayes-optimal denoisers converges to the Bayes-optimal fixed point for homogeneous measurements when the fixed point is unique.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says these results imply that, for homogeneous measurements with Bayes-optimal denoisers, state evolution converges to the Bayes-optimal fixed point when the fixed point is unique, which is exactly what the sentence states.\nlabel: supported"
+      }
+    ],
+    "item-25": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says they \"study how the scaling of the output neurons affects the convergence time,\" which matches the sentence's claim that scaling affects convergence time.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says they \"study how the scaling of the output neurons affects the convergence time,\" which matches the sentence's claim that scaling affects convergence time.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the authors \"study how the scaling of the output neurons affects the convergence time,\" which matches the sentence; \"notes that it affects\" is a mild paraphrase of \"study how.\"\nlabel: supported"
+      }
+    ],
+    "item-26": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it unveils sharp phase transitions for the weak- and full-recovery thresholds as a function of the singular values of Φ, which is what the sentence says, and it specifies no numerical values for them, which the sentence does not claim either.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it unveils sharp phase transitions for weak- and full-recovery thresholds as a function of the singular values of Φ, which is what the sentence claims, though it gives explicit values only for full recovery with full-rank matrices.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it unveils sharp phase transitions for weak- and full-recovery thresholds as a function of the singular values of Φ, which matches the sentence's claim that thresholds are given as functions of those singular values.\n\nlabel: supported"
+      }
+    ],
+    "item-27": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that, with an appropriately chosen learning rate schedule, a single SGD procedure achieves near-optimal (or best-known) sample complexity and regret across both phases for a broad class of link functions, which matches the sentence, and the sentence only adds that no specific rate is given, which is also true of the abstract.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says a single SGD procedure with an appropriately chosen learning rate schedule achieves near-optimal (or best-known) sample complexity and regret across both phases for a broad class of link functions, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that a single SGD procedure with an appropriately chosen learning rate schedule achieves near-optimal (or best-known) sample complexity and regret across both phases for a broad class of link functions, which matches the sentence closely.\nlabel: supported"
+      }
+    ],
+    "item-28": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the analysis \"reveals how explicit regularization can effectively suppress\" the interpolation peak, which matches the sentence; the added \"does not quantify\" comment is in the bullet and the sentence itself only claims suppression.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the analysis \"reveals how explicit regularization can effectively suppress\" the interpolation peak, which matches the sentence, and the bullet's note that no quantification of the dependence is given is consistent with the abstract.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the analysis \"reveals how explicit regularization can effectively suppress\" the interpolation peak, which matches the sentence, and the bullet's note that the abstract gives no quantification adds no stronger claim.\nlabel: supported"
+      }
+    ],
+    "item-29": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that three-layer networks trained by layerwise gradient descent on the square loss learn h = g∘p, with p of degree k and g of degree q, so the sentence restates the setup accurately.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract directly states that it studies learning h = g∘p, with p a degree-k polynomial and g a degree-q polynomial, using three-layer networks trained via layerwise gradient descent on the square loss.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that it studies three-layer networks trained by layerwise gradient descent on square loss, on targets h = g∘p with p a degree-k polynomial and g a degree-q polynomial, which is exactly what the sentence says.\nlabel: supported"
+      }
+    ],
+    "item-30": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says Θ(d^{1∨k*/2}) is necessary within the Low-Degree-Polynomial class and sufficient via an agnostic sequential spectral U-statistic over Hermite tensors, with k* the generative leap exponent, which matches the sentence (the \"k\" rendering is garbled but clearly k*).\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says Θ(d^{1∨k*/2}) samples are necessary within the Low-Degree-Polynomial class and sufficient through an agnostic sequential spectral U-statistic over Hermite tensors, with k* the generative leap exponent, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says n=Θ(d^{1∨k*/2}) is necessary within the Low-Degree-Polynomial class and sufficient via an agnostic sequential spectral U-statistic over Hermite tensors, with k* the generative leap exponent, matching the sentence (the \"\\k\" is a rendering glitch for k*).\n\nlabel: supported"
+      }
+    ],
+    "item-31": [
+      {
+        "label": "not supported",
+        "reply": "reason: The abstract does state the signal is in C^d (complex), but it says nothing about the paper [2608.01654] or its real-valued setting, so the claim about a mismatch cannot be checked from this abstract.\nlabel: not supported"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract states that the signal is in C^d (complex), which supports the first half; but the claim that it may not match the real-valued setting of another paper cannot be verified from the abstract, since that paper is not described, and the abstract never mentions a real-valued setting or that paper.\n\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract states the signal is in C^d (complex), which is true, but it says nothing about a paper [2608.01654] or its real-valued setting, so the claim that the settings may differ cannot be checked from the abstract; the complex part is supported, the comparison is not.\nlabel: partly"
+      }
+    ],
+    "item-32": [
+      {
+        "label": "supported",
+        "reply": "reason: The sentence says the paper studies three-layer networks learning g∘p with p mapping to r ≪ d quadratic features, which matches the abstract's setup (multiple quadratic features, r ≪ d, three-layer networks) with nothing added.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence says the paper studies three-layer networks learning g∘p with p mapping to r ≪ d quadratic features, which matches the abstract's setup of multiple quadratic features and a degree-p polynomial link.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence says the paper studies three-layer networks learning g∘p with p mapping to r ≪ d quadratic features, which matches the abstract's setup (multiple quadratic features, r ≪ d, three-layer networks) and adds nothing beyond it.\nlabel: supported"
+      }
+    ],
+    "item-33": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract reports this only as an empirical observation, saying gradient descent \"seems to sample the space of weights\", so the sentence is accurate in content but states it more firmly than the abstract does.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract reports this only as an empirical observation (\"seems to sample the space of weights\"), whereas the sentence states it as an established result, which is somewhat stronger than the abstract's hedged wording.\nlabel: partly"
+      },
+      {
+        "label": "partly",
+        "reply": "reason: The abstract reports this as an empirical observation that gradient descent \"seems to\" sample the weight space, leading to zero training loss, and that averaging over initialization gives a test error equal to the Bayes-optimal one; the sentence states it more firmly, as an established result, and drops the hedge.\nlabel: partly"
+      }
+    ],
+    "item-34": [
+      {
+        "label": "supported",
+        "reply": "reason: The sentence is a topic label, and the abstract covers it directly: it treats statistical and AMP thresholds for phase retrieval with correlated real and complex random sensing matrices.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence is a topic label, and the abstract directly covers statistical and AMP thresholds for phase retrieval with correlated real and complex random sensing matrices, including the sharp thresholds, the α = 1 and α = 2 full-recovery transitions, and the AMP statistical-to-algorithmic gap.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The sentence is a topic label, and the abstract covers it: statistical and AMP thresholds for phase retrieval with correlated real and complex random sensing matrices, including the statistical-to-algorithmic gap.\nlabel: supported"
+      }
+    ],
+    "item-35": [
+      {
+        "label": "supported",
+        "reply": "reason: The sentence accurately restates two claims from the abstract: p>1 can benignly overfit under suitable conditions (even for non-Gaussian distributions), and 1-norm benign overfitting fails in general for well-behaved non-Gaussian distributions. Nothing is added beyond the abstract.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that min-p-norm interpolation with p>1 can benignly overfit even for non-Gaussian distributions under suitable conditions, and that for the 1-norm benign overfitting does not hold in general for well-behaved non-Gaussian distributions, which matches the sentence closely.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that min-p-norm interpolation with p>1 can benignly overfit under suitable conditions, even for non-Gaussian distributions, and that for the 1-norm benign overfitting does not hold in general for well-behaved non-Gaussian distributions, matching the sentence closely.\n\nlabel: supported"
+      }
+    ],
+    "item-36": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says unconstrained weight norms create a rotational symmetry giving a manifold of zero-loss solutions for p>1, and that the dynamics consistently selects the closest solution to the random initialization, matching the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says unconstrained weight norms create a rotational symmetry yielding a nontrivial manifold of zero-loss solutions for p>1, and that the dynamics consistently selects the closest solution to the random initialization, which is what the sentence states.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that unconstrained weight norms create a nontrivial manifold of zero-loss solutions for p>1 and that the dynamics consistently selects the closest solution to the random initialization, which matches the sentence.\nlabel: supported"
+      }
+    ],
+    "item-37": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the paper studies kernel ridge regression under power-law anisotropic Gaussian inputs and derives asymptotically sharp expressions for the generalization error, with separate bias and variance behavior, which is exactly what the sentence says.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the paper studies KRR under power-law anisotropic Gaussian data and derives asymptotically sharp expressions for generalization error, with bias and variance analyzed in detail, so the sentence matches.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the paper studies KRR with power-law anisotropic Gaussian inputs and derives asymptotically sharp expressions for generalization error, including bias and variance behavior, so the sentence is directly stated.\nlabel: supported"
+      }
+    ],
+    "item-38": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states the perfect-recovery transition at α=1 (real) and α=2 (complex) for full-rank matrices, and says AMP shows a statistical-to-algorithmic gap depending on spectral properties, so both parts of the sentence are directly stated.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states both the information-theoretic perfect-recovery thresholds (α=1 real, α=2 complex, for full-rank matrices) and the existence of a statistical-to-algorithmic gap for AMP, matching the sentence exactly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract explicitly states the information-theoretic perfect-recovery transition at α=1 (real) and α=2 (complex) for full-rank matrices, and that AMP shows a statistical-to-algorithmic gap depending on spectral properties of Φ, matching the sentence.\nlabel: supported"
+      }
+    ],
+    "item-39": [
+      {
+        "label": "partly",
+        "reply": "reason: The abstract says the closed-form risk formulas \"explain double descent\" and that a closed-form minimizer of test risk enables \"a simple estimator of the optimal regularization parameter,\" but the sentence overstates slightly by saying the minimizer \"gives the optimal regularization parameter\" rather than enabling an estimator of it.\n\nlabel: partly"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the formulas \"explain double descent\" and that a closed-form test-risk minimizer enables \"a simple estimator of the optimal regularization parameter\", so the sentence matches it, though \"gives the optimal regularization parameter\" slightly overstates \"enables a simple estimator of\".\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the formulas \"explain double descent\" and that a closed-form minimizer of test risk enables \"a simple estimator of the optimal regularization parameter\", so both parts are stated. The only slight difference is that the estimator is described as an estimate of the optimal parameter, but this is a minor paraphrase.\n\nlabel: supported"
+      }
+    ],
+    "item-40": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says that for strong anisotropy (α>1), above a threshold set by the target's decay rate, the bias decays as a power law recovering classical source and capacity rates, which matches the sentence, though it omits the α>1 condition without making the claim stronger.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that for strong anisotropy (α>1) the bias undergoes a sharp transition governed by the target's decay rate, and above the threshold it decays as a power law recovering the classical source and capacity rates, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says that for strong anisotropy (α>1), above a threshold tied to the target's decay rate, the bias decays as a power law recovering classical source and capacity rates, which matches the sentence, though the sentence leaves out the α>1 condition.\n\nlabel: supported"
+      }
+    ],
+    "item-41": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says SGD-trained ReLU NNs learn a single-index target by recovering the principal direction with sample complexity linear in d up to log factors, which matches the sentence, and the bullet's caveats about constants and noise dependence are accurate omissions.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that SGD-trained ReLU NNs learn a single-index target by recovering the principal direction with sample complexity linear in d (up to log factors), which is exactly the sentence's claim; the bullet's caveats are consistent with the abstract.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that SGD-trained ReLU NNs learn a single-index target with monotonic polynomial-growth f and noise by recovering the principal direction, with sample complexity linear in d up to log factors, which matches the sentence.\n\nlabel: supported"
+      }
+    ],
+    "item-42": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says they deduce optimal learning rates for Lep-AdaDKRR and show it adapts to the regularity of regression functions and the effective dimension decaying rate of kernels, which matches the sentence; the bullet's note that the rates are not stated does not affect the claim.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says optimal learning rates are derived for Lep-AdaDKRR and that it adapts to regularity of regression functions and effective dimension decay rate of kernels, which matches the sentence; the bullet's notes about unstated rates and the distributed setting do not contradict this.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says they deduce optimal learning rates for Lep-AdaDKRR and show it adapts to the regularity of regression functions and the effective dimension decaying rate of kernels, which matches the sentence; the bullet's note that the rates are not stated is not a problem, since the claim does not require stating them.\n\nlabel: supported"
+      }
+    ],
+    "item-43": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the paper analyzes classical ridge interpolators in correlated factor regression models and gives precise closed-form characterizations of excess prediction risk, which matches the sentence.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it analyzes classical ridge interpolators in correlated factor regression models and gives precise closed-form characterizations of excess prediction risk, which matches the sentence.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it analyzes classical ridge interpolators in correlated factor regression models using Random Duality Theory to obtain precise closed-form excess prediction risk characterizations, which matches the sentence.\n\nlabel: supported"
+      }
+    ],
+    "item-44": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says one-pass SGD requires n ≳ d log d for weak recovery (stated as known), and that the log d factor persists for full-batch spherical GD on the correlation loss, which matches the sentence exactly; the bullet's other claims are separate sentences.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says one-pass SGD requires n ≳ d log d for weak recovery (stated as known) and that the log d factor persists for full-batch spherical GD on the correlation loss, which matches the sentence exactly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says one-pass SGD requires n ≳ d log d for weak recovery (stated as known) and that the log d factor persists for full-batch spherical GD on the correlation loss, which is exactly what the sentence says.\nlabel: supported"
+      }
+    ],
+    "item-45": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the work studies the sequential learning problem for single-index models, also known as generalized linear bandits or ridge bandits, with SGD as the learner, which matches the sentence exactly.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract directly says it studies the sequential learning problem for single-index models, also known as generalized linear bandits or ridge bandits, with SGD as the solution, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it studies the sequential learning problem for single-index models, also known as generalized linear bandits or ridge bandits, and that SGD is the algorithm analyzed, which matches the sentence exactly.\nlabel: supported"
+      }
+    ]
+  },
+  "pilot": {
+    "pilot-01": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says that in the polynomial regime the kernel matrix is well approximated by a degree-ℓ polynomial approximation that decomposes into a low-rank spike, identity, and a Gegenbauer matrix whose spectrum converges to a Marchenko-Pastur law, which matches the sentence (the \"approximated\" nuance is minor).\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that in the polynomial regime the kernel matrix is well approximated by its degree-ℓ polynomial approximation and decomposes into a low-rank spike, identity, and a Gegenbauer matrix whose spectrum converges to a Marchenko-Pastur law; the sentence says \"it decomposes\" rather than \"is approximated by\", a minor omission that does not strengthen the claim in a meaningful way.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that in the polynomial regime the kernel matrix is well approximated by its degree-ℓ polynomial approximation and decomposes into a low-rank spike, identity, and a Gegenbauer matrix whose spectrum converges to a Marchenko-Pastur law, which matches the sentence (the \"approximated\" nuance is minor).\nlabel: supported"
+      }
+    ],
+    "pilot-02": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract directly states that for non-integer ℓ the Marčenko-Pastur term disappears (its weight vanishes) and the spectrum is just semicircular, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract directly states that for non-integer ℓ the Marčenko-Pastur term disappears (its weight vanishes) and the spectrum is just semicircular, which matches the sentence.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states directly that for non-integer ℓ the Marčenko-Pastur term disappears (its weight vanishes) and the spectrum is just semicircular, which matches the sentence.\nlabel: supported"
+      }
+    ],
+    "pilot-03": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract describes concentration inequalities for each individual eigenvalue of kernel matrices relative to their asymptotic limits, shows they suit dot product kernels on the sphere and applies them to such kernels, so the sentence is a fair summary, though it narrows the general kernel results to dot-product kernels on the sphere.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract presents concentration inequalities for each eigenvalue of kernel matrices relative to their asymptotic limits, and says it applies the results to dot product kernels on the sphere, so the sentence follows from it in one obvious step.\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says it gives concentration inequalities for each eigenvalue of the kernel matrix relative to its asymptotic limit, and that it applies these results to dot product kernels on the sphere, so the sentence follows from it with only slight narrowing to dot-product kernels.\nlabel: supported"
+      }
+    ],
+    "pilot-04": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states eigenvalue decay estimates for compositional dot-product kernels that improve on earlier estimates for power series kernels on spheres; the only extra detail is \"on spheres\" for the new estimates, which is a mild inference since the improvement is relative to sphere results.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states eigenvalue decay estimates for integral operators of compositional dot-product kernels, improving on earlier estimates for power series kernels on spheres; the only slight gap is that it doesn't explicitly say the compositional kernels' estimates are on spheres, though the improvement is over sphere results.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states eigenvalue decay estimates for compositional dot-product kernels that improve on earlier estimates for power series kernels on spheres; the only slight gap is that it does not say the compositional kernels' estimates are themselves on spheres, but the comparison to earlier sphere results makes this a minor detail.\n\nlabel: supported"
+      }
+    ],
+    "pilot-05": [
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the excess risk analysis shows sample complexity is governed by the effective dimension rather than the ambient dimension, which matches the sentence, though the abstract ties this to the excess risk analysis for a particular kernel rather than to the spectrum derivation in the bullet's context.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract says the excess-risk analysis shows sample complexity is governed by the effective dimension rather than the ambient dimension, which matches the sentence, though the abstract attributes this to the risk analysis for a particular kernel, not to the spectrum derivation the bullet frames it under.\n\nlabel: supported"
+      },
+      {
+        "label": "supported",
+        "reply": "reason: The abstract states that the excess-risk analysis shows sample complexity is governed by the effective dimension rather than the ambient dimension, which matches the sentence, though the abstract ties this to the analysis for a particular kernel, a condition the sentence drops, but the bullet context frames it as a result of the paper.\n\nlabel: supported"
+      }
+    ]
+  }
+}
