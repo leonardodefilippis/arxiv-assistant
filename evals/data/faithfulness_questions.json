@@ -1,0 +1,52 @@
+[
+  {
+    "id": "random_features",
+    "question": "How many random features are needed for random features ridge regression to reach the same error rate in the number of samples as kernel ridge regression?",
+    "query": "abs:\"random features\" AND abs:\"ridge regression\""
+  },
+  {
+    "id": "interpolation_peak",
+    "question": "In empirical risk minimization in the high-dimensional regime, how does the test error at the interpolation peak depend on the regularization strength?",
+    "query": "abs:\"double descent\" AND (abs:\"ridge\" OR abs:\"regularization\")"
+  },
+  {
+    "id": "benign_overfitting",
+    "question": "Under which conditions on the data covariance is overfitting benign in linear regression?",
+    "query": "abs:\"benign overfitting\" AND abs:\"linear regression\""
+  },
+  {
+    "id": "krr_rates",
+    "question": "In kernel ridge regression, what determines the exponent of the power-law decay of the test error with the number of samples?",
+    "query": "abs:\"kernel ridge regression\" AND (abs:\"learning curves\" OR abs:\"decay rates\" OR abs:\"scaling laws\" OR abs:\"source and capacity\")"
+  },
+  {
+    "id": "multi_index",
+    "question": "How many samples are needed to learn a Gaussian multi-index model with a polynomial-time algorithm?",
+    "query": "abs:\"multi-index models\" AND abs:\"sample complexity\""
+  },
+  {
+    "id": "single_index_sgd",
+    "question": "How many samples does online SGD need to learn a single-index model?",
+    "query": "(abs:\"single-index\" OR abs:\"single index\") AND (abs:\"SGD\" OR abs:\"stochastic gradient descent\")"
+  },
+  {
+    "id": "phase_retrieval",
+    "question": "What is the smallest ratio of samples to dimension that allows weak recovery in phase retrieval, statistically and with polynomial-time algorithms?",
+    "query": "abs:\"phase retrieval\" AND (abs:\"weak recovery\" OR abs:\"information-theoretic\" OR abs:\"computational gap\")"
+  },
+  {
+    "id": "amp",
+    "question": "When does approximate message passing reach the Bayes-optimal error in generalized linear models?",
+    "query": "abs:\"approximate message passing\" AND abs:\"generalized linear\" AND (abs:\"Bayes-optimal\" OR abs:\"optimal\")"
+  },
+  {
+    "id": "quadratic_networks",
+    "question": "What is known about the generalization of neural networks with quadratic activation?",
+    "query": "abs:\"quadratic activation\" AND (abs:\"generalization\" OR abs:\"teacher\" OR abs:\"sample complexity\" OR abs:\"Bayes-optimal\")"
+  },
+  {
+    "id": "depth",
+    "question": "When does depth reduce the number of samples that a neural network needs to learn a function?",
+    "query": "abs:\"sample complexity\" AND (abs:\"three-layer\" OR abs:\"depth separation\" OR abs:\"benefits of depth\" OR abs:\"deep networks\") AND abs:\"learning\""
+  }
+]
